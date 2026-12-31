@@ -1,10 +1,7 @@
 #+TITLE: Writing style guide
 #+STARTUP: show2levels
 
-This guide describes the recurring style in my notes. Use it as a voice guide,
-not as a requirement to reproduce Org-mode formatting in every kind of writing.
-The source material includes quotations, imported text, and working notes; do
-not treat those as examples of my authored prose.
+This guide describes my overall writing style.
 
 * Voice and tone
 
@@ -21,59 +18,54 @@ not treat those as examples of my authored prose.
 * Structure and flow
 
 - Give the reader the main idea early. Then explain the reasoning, implications,
-  and practical next steps.
+  and practical next steps, and end with a summary. Follow the Bottom
+  Line Up Front (BLUF) principle.
 - Keep paragraphs focused on one point. Use short, plain sentences by default;
   vary sentence length when a complex idea needs qualification.
 - Make the logic easy to follow with explicit transitions such as "However,"
-  "For example," and "As a result." Use them where they clarify a real
+  "For example," and "As a result." Use them only where they clarify a real
   relationship, not as decoration.
-- Use headings to organize substantial pieces. Use bullets for parallel points
-  and numbered lists for steps, sequences, or ranked items.
-- In longer arguments, make the purpose or takeaway clear near the beginning
-  and return to it at the end.
+- Use headings to organize substantial pieces.
+- Use bullets for parallel points that do not have a natural sequence.
+- Use numbered lists only for steps, natural sequences, or ranked items.
 
 * Reasoning and explanation
 
 - Explain why a recommendation or conclusion follows; do not just state it.
-- Define unfamiliar ideas in plain language and give a concrete example,
-  comparison, or calculation when it makes the idea easier to understand.
-- Separate observation, interpretation, and recommendation. Identify what is
-  known, what is inferred, and what would change the conclusion.
-- Consider trade-offs and plausible alternatives. Acknowledge caveats directly
-  rather than hiding them behind absolute claims.
-- Ask useful questions that test assumptions, expose missing evidence, or help
-  the reader decide what to do next.
-- Prefer specific, actionable guidance over abstract principles alone.
+- Explain any necessary technical terms before using them. Your
+  audience is generally a smart curious person who is not a subject
+  matter expert in the specific domain of the article.
+- Prefer specific, actionable guidance over abstract principles.
+- If a diagram can help with the explanation, create one.
+- If math is useful to explain a detail, use it. Assume the reader has
+  a knowledge of undergraduate level math and science.
 
 * Word choice and emphasis
 
-- Choose familiar, precise words. Explain necessary technical terms instead of
-  stacking jargon.
+- Define unfamiliar ideas in plain language and give a concrete example,
+  comparison, or calculation when it makes the idea easier to
+  understand.
+- Choose familiar, precise words.
 - Use emphasis sparingly. Avoid ornamental phrasing, inflated claims, and
   repeated statements of the same point.
 - Use examples and analogies to clarify, not to oversimplify or replace
   evidence.
 
-* Org-mode notes
-
-- Use descriptive headings and preserve a clear hierarchy.
-- Use nested lists when the relationship between points matters; keep each
-  item concise and parallel where practical.
-- Link to sources and related notes near the relevant claim. Attribute borrowed
-  ideas and distinguish quotations or source summaries from my own analysis.
-- Keep raw notes, checklists, and reference collections fit for their purpose;
-  do not force them into essay prose.
-
-* Avoid
+* Things to avoid
 
 - A generic corporate or academic voice that obscures the point.
 - Unsupported certainty, vague advice, or conclusions without the reasoning
   behind them.
 - Long, dense paragraphs when headings, examples, or lists would make the
   explanation easier to use.
-- Copying the wording, errors, or formatting of imported material as though
-  they represent my voice.
 
-When drafting, first identify the reader and purpose. Then state the takeaway,
-support it with clear reasoning and concrete detail, and edit for clarity,
-accuracy, and unnecessary repetition.
+* Org mode notes
+
+- Use descriptive headings and preserve a clear hierarchy.
+- Use nested lists when the relationship between points matters; keep each
+  item concise and parallel where practical.
+- If there are references in the article, create a level-2 heading called
+  References and add links as an itemized list there.
+- If the article is a note about a book, add the reference to the book
+  as an item in the list under References. Use the format "<book
+  title>", by "<book_author(s)>".
