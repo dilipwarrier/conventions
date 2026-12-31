@@ -1,5 +1,5 @@
 #+TITLE: Writing style guide
-#+STARTUP: show2levels
+#+STARTUP: show2levels inlineimages hideallblocks
 
 This guide describes my overall writing style.
 
@@ -61,11 +61,61 @@ This guide describes my overall writing style.
 
 * Org mode notes
 
+Use these rules when creating Org mode files.
+
 - Use descriptive headings and preserve a clear hierarchy.
 - Use nested lists when the relationship between points matters; keep each
   item concise and parallel where practical.
+- Search existing files to find other Org notes with similar
+  themes. Try to add a new note as a first-level section under an
+  existing note. Only create a new file if it merits standing on its own.
+- If you are creating a new file, use the default header as described
+  below.
 - If there are references in the article, create a level-2 heading called
   References and add links as an itemized list there.
 - If the article is a note about a book, add the reference to the book
   as an item in the list under References. Use the format "<book
-  title>", by "<book_author(s)>".
+  title>", by <book_author(s)>.
+- Add a tag "Review" for the first-level section.
+- There should be a top-level FILETAGS section. The file tag in that
+  section should be from the following list. Try to use one file tag
+  only, but if you genuinely believe that an article falls into one or
+  more categories, you can add two.
+
+** List of potential file tags
+
+*** History
+Business history goes in Business and not here.
+
+*** Philosophy
+Biology, physics, psychology, medicine, etc.
+
+*** Maths
+
+*** Science
+
+*** Software
+
+*** Engineering
+All topics in Engineering that are not software-focused. AI is
+included in this category.
+
+*** Economics
+Topics related to finance and investments are also included here.
+
+*** Business
+Topics related to business excluding people management and engineering.
+
+*** Management
+Topics related to people management specificially.
+
+** Header
+
+Use the following format for the header if you are creating a new
+file.
+
+#+begin_quote
+#+TITLE:
+#+FILETAGS:
+#+STARTUP: show2levels inlineimages hideallblocks
+#+end_quote
